@@ -42,7 +42,7 @@ function TodoForm({ onAddTask }) {
             aria-invalid={Boolean(error)}
             aria-describedby={error ? 'task-form-error' : undefined}
           />
-          <button type="submit" className="btn btn-primary">
+          <button type="submit" className="btn btn-add">
             <svg
               width="16"
               height="16"

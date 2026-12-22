@@ -242,6 +242,20 @@
   background: var(--primary-hover);
 }
 
+.btn-add {
+  background: #ea580c;
+  color: #fff;
+  box-shadow: 0 4px 12px -4px rgba(234, 88, 12, 0.55);
+}
+
+.btn-add:hover {
+  background: #c2410c;
+}
+
+.btn-add:focus-visible {
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.28);
+}
+
 .btn-sm {
   padding: 6px 10px;
   font-size: 0.8rem;
